@@ -15,4 +15,10 @@ public interface TestConfig extends Config {
 
     @Key("APP_USERNAME") @DefaultValue("dummyUser") String appUsername();
     @Key("APP_PASSWORD") @DefaultValue("dummyPass") String appPassword();
+
+    @Key("CARD_NUMBER") String cardNumber();
+    @Key("CARD_EXP_MONTH") String cardExpMonth();
+    @Key("CARD_EXP_YEAR") String cardExpYear();
+    @Key("CARD_CVV") String cardCvv();
+
 }
